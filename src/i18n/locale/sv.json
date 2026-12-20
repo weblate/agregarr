@@ -775,7 +775,7 @@
   "components.Dashboard.allServices": "Alla tjänster",
   "components.Dashboard.allSources": "Alla källor",
   "components.Dashboard.allStatuses": "Alla statusar",
-  "components.Dashboard.approved": "Approve Godkänd",
+  "components.Dashboard.approved": "Godkänd",
   "components.Dashboard.autoRequest": "Automatisk",
   "components.Dashboard.available": "Tillgänglig",
   "components.Dashboard.clearFilters": "Rensa filter",
